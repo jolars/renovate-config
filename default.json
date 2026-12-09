@@ -8,6 +8,10 @@
   "vulnerabilityAlerts": {
     "enabled": true
   },
+  "npm": {
+    "minimumReleaseAge": "1 day",
+    "minimumReleaseAgePackageManagerSync": true
+  },
   "packageRules": [
     {
       "matchManagers": ["github-actions"],
