@@ -12,6 +12,11 @@
     "minimumReleaseAge": "1 day",
     "minimumReleaseAgePackageManagerSync": true
   },
+  "pep621": {
+    "lockFileMaintenance": {
+      "enabled": true
+    }
+  },
   "packageRules": [
     {
       "matchManagers": ["github-actions"],
