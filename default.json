@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "platformAutomerge": true,
+  "platformAutomerge": false,
   "automergeType": "pr",
   "automergeStrategy": "squash",
   "semanticCommits": "enabled",
@@ -14,7 +14,8 @@
   },
   "pep621": {
     "lockFileMaintenance": {
-      "enabled": true
+      "enabled": true,
+      "automerge": true
     }
   },
   "packageRules": [
